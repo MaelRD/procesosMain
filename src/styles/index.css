@@ -1,0 +1,182 @@
+/* Procesos — design tokens (paleta: #F5F5F5 / #DFF1F1 / #BBD5DA / #FF0000) */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif&display=swap');
+
+:root {
+  /* type */
+  --f-sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --f-serif: "Instrument Serif", ui-serif, Georgia, serif;
+
+  /* accents */
+  --acc-1: #B83A3A;       /* rojo brick refinado, baja saturación */
+  --acc-2: #6FA8B1;       /* teal apagado derivado de BBD5DA */
+  --acc-1-deep: #8E2D2D;
+  --acc-2-deep: #4F8088;
+  --acc-soft: #DFF1F1;
+  --acc-mid:  #BBD5DA;
+
+  --grad-primary: linear-gradient(135deg, #B83A3A 0%, #8E2D2D 100%);
+  --grad-soft:    linear-gradient(135deg, rgba(184, 58, 58, 0.06) 0%, rgba(187, 213, 218, 0.30) 100%);
+  --grad-text:    linear-gradient(100deg, #B83A3A 0%, #8E2D2D 70%);
+
+  /* radii */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* timing */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* LIGHT (default — la paleta es predominantemente clara) */
+:root,
+:root[data-theme="light"] {
+  --bg: #F5F5F5;
+  --bg-2: #FFFFFF;
+  --surf: #FFFFFF;
+  --surf-2: #FAFBFB;
+  --surf-3: #DFF1F1;
+  --line: rgba(15, 35, 40, 0.08);
+  --line-2: rgba(15, 35, 40, 0.14);
+  --line-strong: rgba(15, 35, 40, 0.22);
+  --fg: #0E1B1F;
+  --fg-2: #2E4047;
+  --fg-3: #5A6E76;
+  --fg-4: #8DA1A8;
+  --chip: rgba(187, 213, 218, 0.28);
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-strong: rgba(255, 255, 255, 0.88);
+  --halo: 0 0 0 1px rgba(15, 35, 40, 0.06), 0 30px 80px -20px rgba(184, 58, 58, 0.08), 0 10px 40px -10px rgba(187, 213, 218, 0.28);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 10px 30px -16px rgba(15, 35, 40, 0.10);
+  /* semantic pill tokens — legibles en fondo claro */
+  --pill-red-fg: #8E2D2D;     --pill-red-bg: rgba(184, 58, 58, 0.07);    --pill-red-bd: rgba(184, 58, 58, 0.20);
+  --pill-teal-fg: #2F6770;    --pill-teal-bg: rgba(187, 213, 218, 0.42); --pill-teal-bd: rgba(111, 168, 177, 0.55);
+  --pill-amber-fg: #8A5A00;   --pill-amber-bg: rgba(250, 204, 21, 0.20); --pill-amber-bd: rgba(202, 138, 4, 0.45);
+  --pill-orange-fg: #B24300;  --pill-orange-bg: rgba(251, 146, 60, 0.16); --pill-orange-bd: rgba(234, 88, 12, 0.40);
+  --pill-pink-fg: #B6206A;    --pill-pink-bg: rgba(236, 72, 153, 0.14);  --pill-pink-bd: rgba(236, 72, 153, 0.40);
+  color-scheme: light;
+}
+
+/* DARK */
+:root[data-theme="dark"] {
+  --bg: #0B1416;
+  --bg-2: #0F1B1E;
+  --surf: #131F23;
+  --surf-2: #182629;
+  --surf-3: #1F2F34;
+  --line: rgba(223, 241, 241, 0.08);
+  --line-2: rgba(223, 241, 241, 0.14);
+  --line-strong: rgba(223, 241, 241, 0.22);
+  --fg: #ECF4F5;
+  --fg-2: #C1D1D4;
+  --fg-3: #8DA1A8;
+  --fg-4: #5A6E76;
+  --chip: rgba(223, 241, 241, 0.06);
+  --glass: rgba(19, 31, 35, 0.6);
+  --glass-strong: rgba(15, 27, 30, 0.78);
+  --halo: 0 0 0 1px rgba(223, 241, 241, 0.06), 0 30px 80px -20px rgba(255, 0, 0, 0.28), 0 10px 40px -10px rgba(111, 168, 177, 0.22);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 10px 30px -12px rgba(0, 0, 0, 0.7);
+  /* semantic pill tokens — legibles en fondo oscuro */
+  --pill-red-fg: #E8A5A5;     --pill-red-bg: rgba(184, 58, 58, 0.18);    --pill-red-bd: rgba(184, 58, 58, 0.30);
+  --pill-teal-fg: #BBD5DA;    --pill-teal-bg: rgba(187, 213, 218, 0.14); --pill-teal-bd: rgba(187, 213, 218, 0.30);
+  --pill-amber-fg: #FDE047;   --pill-amber-bg: rgba(250, 204, 21, 0.14); --pill-amber-bd: rgba(250, 204, 21, 0.30);
+  --pill-orange-fg: #FB923C;  --pill-orange-bg: rgba(251, 146, 60, 0.14); --pill-orange-bd: rgba(251, 146, 60, 0.30);
+  --pill-pink-fg: #F9A8D4;    --pill-pink-bg: rgba(236, 72, 153, 0.14);  --pill-pink-bd: rgba(236, 72, 153, 0.30);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--f-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "ss01", "ss02", "cv11";
+}
+::selection { background: rgba(255, 0, 0, 0.18); color: var(--fg); }
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; }
+
+/* utility */
+.text-grad {
+  background: var(--grad-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.mono { font-family: var(--f-mono); font-feature-settings: "ss01"; }
+.serif { font-family: var(--f-serif); font-style: italic; }
+
+/* scrollbars */
+.scroll, .scroll * { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+.scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 4px; }
+.scroll::-webkit-scrollbar-track { background: transparent; }
+
+/* glow blobs */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.6;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* common card */
+.card {
+  background: var(--surf);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+}
+
+/* keyboard chip */
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--line-2);
+  background: var(--chip);
+  font-family: var(--f-mono);
+  font-size: 10.5px;
+  color: var(--fg-2);
+  line-height: 1;
+}
+
+/* tiny shimmer */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 0.85; }
+}
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* focus */
+:focus-visible {
+  outline: 2px solid var(--acc-1);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
